@@ -275,7 +275,7 @@ function buildResumeScopeButton(key: string, scope: ResumeScope, active: boolean
 }
 
 function escapeMarkdown(text: string) {
-  return text.replace(/[`*_~]/g, "\\$&");
+  return text.replace(/[\\`*_~]/g, "\\$&");
 }
 
 function sharedCardConfig() {
